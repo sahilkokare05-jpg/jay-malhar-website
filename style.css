@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background: #7b1e1e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background: #b33939;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero */
+.hero {
+    background: #f7f1e3;
+    text-align: center;
+    padding: 50px;
+}
+
+.hero button {
+    padding: 12px 25px;
+    background: #b33939;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Services */
+.services {
+    text-align: center;
+    padding: 40px;
+}
+
+.services .box {
+    display: inline-block;
+    width: 250px;
+    border: 1px solid #ccc;
+    margin: 15px;
+    padding: 20px;
+}
+
+/* Contact */
+.contact {
+    background: #f1f2f6;
+    text-align: center;
+    padding: 40px;
+}
+
+.contact input,
+.contact textarea {
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+}
+
+.contact button {
+    background: #25D366;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Map */
+.map {
+    text-align: center;
+    padding: 40px;
+}
+
+/* Footer */
+footer {
+    background: #7b1e1e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Floating Buttons */
+.float-buttons {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.float-buttons a {
+    display: block;
+    margin-top: 10px;
+    padding: 12px 18px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.float-whatsapp {
+    background: #25D366;
+}
+
+.float-call {
+    background: #0a3d62;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    .services .box {
+        width: 90%;
+    }
+
+    .contact input,
+    .contact textarea {
+        width: 95%;
+    }
+}
